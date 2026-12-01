@@ -4,7 +4,7 @@
 - dumbass :D
 - i like to code >.<
 - learning game hacking and reverse engineering :o
-- i do cpp, c#, python, lua(u), xaml, web dev
+- i do cpp, c#, python, lua(u), xaml, web dev ( plan to add rust to my stack )
 
 ## currently working on
 - akari softworks ( group of projects )  
