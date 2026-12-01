@@ -7,6 +7,15 @@
 - i do cpp, c#, python, lua(u), xaml, web dev
 
 ## currently working on
-- obsidian script ( intermediate language )
+- akari softworks ( group of projects )  
+- obsidian script ( intermediate language ) ( on pause currently )  
 
-note - check out my server @ https://discord.gg/skidding ^-^
+## future plans
+- lily ( imgui-like with easier and more customizable api )
+- and more :D
+
+check out my community @ https://discord.gg/skidding ^-^  
+
+some project links:  
+@ https://discord.gg/akariwtf :3
+@ https://akari.wtf/ :p
